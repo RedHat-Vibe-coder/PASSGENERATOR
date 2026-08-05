@@ -83,7 +83,7 @@ a = error(A)
 B = "[2] Enter Password list Final Number   : "
 b = error(B)
 while True:
-    C = input(" \n [3] Enter password file saved as name  :").strip()
+    C = input(" \n [3] Enter password file saved as name  : ").strip()
     if not C :
         print(f"{RED}[!] Error : Input a value here.{RESET}")
         continue
