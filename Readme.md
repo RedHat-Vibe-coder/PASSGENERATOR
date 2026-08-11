@@ -24,7 +24,7 @@ A lightweight command-line tool designed to instantly create custom numeric pass
 
 1. **Run the script:**
    ```bash
-   python password.py<div align="center">
+   python password.py
 
 # 🔑 PASSGENERATOR
 
